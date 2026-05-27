@@ -5,7 +5,9 @@ This repo allows you to have the resources or instructions for testing our featu
 When developing a new feature please create a new directory with all the required resources + README with instructions on what to expect/how to test it.
 
 
-## Existing repos for resources
+## Existing repos for resource
+
+
 
 * Supply chain - https://github.com/try-bridgecrew/supplygoat
 * Terraform - https://github.com/try-bridgecrew/terragoat
